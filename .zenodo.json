@@ -6,11 +6,8 @@
   "license": "MIT",
   "version": "1.0.0",
   "keywords": [
-    "path-signature",
-    "cartan-group",
-    "gksl",
-    "cptp",
-    "quantum-control"
+    "reproducibility",
+    "scientific-computing"
   ],
   "creators": [
     {

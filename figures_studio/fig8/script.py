@@ -33,10 +33,10 @@ ax.axhline(1.0, color=qk.OI["slate"], linestyle="--", linewidth=1.3, zorder=1)
 ax.text(6.1, 1.07, "Runtime parity (ratio = 1)", ha="left", va="bottom", fontsize=8.8, color=qk.OI["slate"])
 
 # Thin whiskers (min-max) and thick IQR bars
-ax.vlines(mesh, vmin, vmax, color=qk.OI["grey"], linewidth=1.3, label="Minimum--maximum range", zorder=2)
+ax.vlines(mesh, vmin, vmax, color=qk.OI["grey"], linewidth=1.3, label="Minimum\u2013maximum range", zorder=2)
 ax.scatter(mesh, vmin, color=qk.OI["grey"], marker="_", s=70, zorder=3)
 ax.scatter(mesh, vmax, color=qk.OI["grey"], marker="_", s=70, zorder=3)
-ax.vlines(mesh, q25, q75, color=qk.OI["sky"], linewidth=6.0, label="Interquartile range (25th--75th)", zorder=4)
+ax.vlines(mesh, q25, q75, color=qk.OI["sky"], linewidth=6.0, label="Interquartile range (25th\u201375th)", zorder=4)
 ax.plot(mesh, med, color=qk.OI["blue"], marker="o", linestyle="-", linewidth=1.9, markersize=6.5, label="Median ratio", zorder=5)
 
 qk.ortho_callout(ax, r"Median $3.087$", xy=(8.0, med[0]), xytext=(16.5, 3.55), color=qk.OI["blue"], mode="hv", fontsize=8.8)
