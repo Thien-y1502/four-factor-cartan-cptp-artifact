@@ -1,0 +1,135 @@
+{
+  "scope": "Recorded aggregate numerical evidence; no raw trajectory or original full replay data are included.",
+  "source_files": {
+    "E08_RETURN_AUDIT_V0_8.json": "5ac59285b0363965b1e49b9d56e0fb8814e604b9d3b0c2b96d08681837394b25",
+    "E09_SECONDARY_CLUSTER_CORRECTION.json": "67884d26bbabd8c6ce9f2a3e365e6b30b0acbe3a9a1abd50e79c3909882f07b4"
+  },
+  "original_replay_archive_sha256": "f1ad0fbb0725e13c3ae58fa15557b6258905cfa4a0bb451c48672945962c1b9d",
+  "primary": {
+    "raw_rows": 11250,
+    "reference_rows": 450,
+    "independent_driver_seeds": 30,
+    "paired_comparisons": 2250,
+    "mean_cell_median_log10_ratio": -1.0562958123911705,
+    "cluster_bootstrap_95_log10": [
+      -1.1198999862075705,
+      -0.9886866276308764
+    ],
+    "fold_reduction": 11.38402425496286,
+    "fold_interval": [
+      9.742863715695817,
+      13.179531918126678
+    ],
+    "reversals": 20,
+    "worst_ratio": 3.403044960216547,
+    "favorable_cell_medians": 75,
+    "physicality": {
+      "step3_compiler": {
+        "n": 2250,
+        "cp_fail": 0,
+        "tp_fail": 0
+      },
+      "step2_compiler": {
+        "n": 2250,
+        "cp_fail": 0,
+        "tp_fail": 0
+      },
+      "pl4_replay": {
+        "n": 2250,
+        "cp_fail": 0,
+        "tp_fail": 0
+      },
+      "exponential_midpoint": {
+        "n": 2250,
+        "cp_fail": 0,
+        "tp_fail": 0
+      },
+      "joint_log_diagnostic": {
+        "n": 2250,
+        "cp_fail": 26,
+        "tp_fail": 0
+      }
+    },
+    "inclusive_cpu_ratio_median": 1.5638921744862784,
+    "cost_by_mesh": {
+      "8": {
+        "minimum": 2.1831143787696496,
+        "q25": 2.793060122747372,
+        "median": 3.087332688081771,
+        "q75": 3.4527152318388583,
+        "maximum": 4.408198901806038
+      },
+      "32": {
+        "minimum": 1.059488935903935,
+        "q25": 1.4678098038129332,
+        "median": 1.55584914717842,
+        "q75": 1.64864821853533,
+        "maximum": 2.3124499508652367
+      },
+      "128": {
+        "minimum": 0.8745034818888712,
+        "q25": 1.0894476285368666,
+        "median": 1.132736860859314,
+        "q75": 1.157692194687703,
+        "maximum": 1.821425673393227
+      }
+    },
+    "strict_resolution_failed": 18,
+    "strict_resolution_total": 18,
+    "resolution_total": 27,
+    "npi4_wins": 2,
+    "smooth_cells": 16,
+    "robustness_favorable": 24,
+    "robustness_cells": 24
+  },
+  "environment": {
+    "matplotlib": "3.10.3",
+    "numpy": "2.2.6",
+    "pip_freeze": [
+      "contourpy==1.4.0",
+      "cycler==0.12.1",
+      "fonttools==4.67.0",
+      "kiwisolver==1.5.1",
+      "matplotlib==3.10.3",
+      "numpy==2.2.6",
+      "packaging==26.3",
+      "pillow==12.3.0",
+      "pyparsing==3.3.3",
+      "python-dateutil==2.9.0.post0",
+      "scipy==1.15.3",
+      "six==1.17.0"
+    ],
+    "platform": "Linux-6.6.122+-x86_64-with-glibc2.39",
+    "python": "3.13.15 (main, Aug  6 2026, 11:06:22) [GCC 13.3.0]",
+    "scipy": "1.15.3"
+  },
+  "hardware": {
+    "cpu_count": 2,
+    "nvidia_smi": "Not used: CPU dense simulation",
+    "platform": "Linux-6.6.122+-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "quantum_hardware": "NOT_USED"
+  },
+  "secondary": {
+    "status": "SUPPORTED",
+    "reason": "Original supplemental script bootstraps 180 dependent rows; replaced by whole-driver-seed cluster resampling, retaining every H/system/mesh condition.",
+    "independent_seeds": 10,
+    "conditions_per_seed": 18,
+    "draws": 10000,
+    "bootstrap_seed": 20261016,
+    "estimator": "Median across all 180 paired log10(error step3 / perturbed-four-factor) observations; same point estimator as original.",
+    "point_log10": -0.33395273422723293,
+    "corrected_cluster_95_log10": [
+      -0.4957621804950586,
+      -0.17711210957238016
+    ],
+    "fold_reduction": 2.15750958713314,
+    "fold_interval": [
+      1.5035300399950147,
+      3.1315704078555173
+    ],
+    "input_sha256": "ab74576cfa16f371b961671145f90c9f1b325230396771b6c09117f8f8bf82fb",
+    "amendment": "Post-return statistical correction, not a preregistered analysis; no method, seed, metric or raw-data change. Original interval must not be published as independent-seed uncertainty."
+  },
+  "privacy_note": "Local source paths are omitted. Scientific values are unaltered. The superseded row-wise interval is deliberately excluded."
+}

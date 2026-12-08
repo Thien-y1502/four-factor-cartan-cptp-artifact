@@ -1,0 +1,22 @@
+{
+  "stem": "fig3",
+  "renderer": "LaTeX_TikZ_Standalone_Tectonic_0.17.0",
+  "style_version": "V2_LaTeX_Serif_Ortho",
+  "generated_utc": "2026-12-08T19:01:41.758430+00:00",
+  "dpi_png": 600,
+  "source_tex": "fig3.tikz.tex",
+  "outputs": {
+    "pdf": {
+      "file": "fig3.pdf",
+      "sha256": "2e537f46bc2dc926fd44b0e512097684b43016e00bfb745d2437a7a193dd5479"
+    },
+    "png": {
+      "file": "fig3.png",
+      "sha256": "6c6497715c7ed29abb1851b4fd17f50c99b4ccc733b03b7336bee18e9be50e62"
+    },
+    "svg": {
+      "file": "fig3.svg",
+      "sha256": "bc377ac8d253fa0286c2303d4b74644ff9541e19eda5fd0d0006a92a006d9002"
+    }
+  }
+}

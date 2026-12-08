@@ -1,0 +1,28 @@
+{
+  "stem": "fig2",
+  "preset": "elsevier_cassc",
+  "style_version": "V2_LaTeX_Serif_Ortho",
+  "generated_utc": "2026-12-08T19:00:01.282440+00:00",
+  "dpi_png": 600,
+  "outputs": {
+    "pdf": {
+      "file": "fig2.pdf",
+      "sha256": "29163bae69c125005615b11b64c3f2ea4deb599d84134b5dbd2d985d791810eb"
+    },
+    "svg": {
+      "file": "fig2.svg",
+      "sha256": "b80b9c3e62c4f07325fcb2f5b919080e3625a0c8b0e0e0a31befebd5db4ab82f"
+    },
+    "png": {
+      "file": "fig2.png",
+      "sha256": "00d3833fc7f5c62633545f11fadab9d1f8431f410e75a82a6814c66f48019ea5"
+    }
+  },
+  "source_csvs": [
+    {
+      "path": "plot_data.csv",
+      "sha256": "e97f013b36a35a69f863cb1164d323cfe33b9b5d1c359483dd1d8d0162c99a4d"
+    }
+  ],
+  "notes": "V2 Fig 2 exact moment-based replacement (elsevier_cassc STIX)"
+}

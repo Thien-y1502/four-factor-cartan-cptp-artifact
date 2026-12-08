@@ -1,0 +1,32 @@
+{
+  "stem": "fig5",
+  "preset": "elsevier_cassc",
+  "style_version": "V2_LaTeX_Serif_Ortho",
+  "generated_utc": "2026-12-08T19:01:46.993938+00:00",
+  "dpi_png": 600,
+  "outputs": {
+    "pdf": {
+      "file": "fig5.pdf",
+      "sha256": "04d9dbe14c8e799080b4fadd62b8cfcb37e31eeaa9f1d30d9051a416b562833c"
+    },
+    "svg": {
+      "file": "fig5.svg",
+      "sha256": "a13ab33c7d2131c1e82f4c458eb8a5c774668458b0a5ab737776a2566236ba08"
+    },
+    "png": {
+      "file": "fig5.png",
+      "sha256": "cccd64191f2a33155e112f6ca918f1afd79ce0ab0899113de196890bda0ddf1e"
+    }
+  },
+  "source_csvs": [
+    {
+      "path": "plot_data.csv",
+      "sha256": "da8e6d0bcbd172dd629767c68ea5abeff264176fffb2515ea948514afe456931"
+    },
+    {
+      "path": "analytical_ordered_surface.csv",
+      "sha256": "483f57a560007a91af8bcf34b96a90390d04e1db17e78638fe1dfb7d7d1ab2e8"
+    }
+  ],
+  "notes": "V2 Fig 5 ordered response surface and small-scale convergence (elsevier_cassc STIX)"
+}

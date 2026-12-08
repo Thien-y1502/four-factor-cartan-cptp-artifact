@@ -1,0 +1,121 @@
+{
+  "format": "LaTeX/PGFPlots vector PDFs",
+  "figures": [
+    {
+      "number": 1,
+      "stem": "figure02_geometry",
+      "evidence_class": "Analytical moment geometry",
+      "scope": "Known half-space polynomial in moment coordinates; no empirical observations",
+      "data_files": [],
+      "source_sha256": "e2f9cb271e8a3ffe1e8323c772f96e543c4b1438d584899e48106853b931416b",
+      "data_sha256": {}
+    },
+    {
+      "number": 2,
+      "stem": "figure01_reconstruction",
+      "evidence_class": "Analytical control-path example",
+      "scope": "Equal truncated signatures, not equal physical channels",
+      "data_files": [],
+      "source_sha256": "ab01cbb0d589884f134c552ef08716949baf74f356499dc176b3e3ab9448b155",
+      "data_sha256": {}
+    },
+    {
+      "number": 3,
+      "stem": "figure03_quantum",
+      "evidence_class": "Channel composition and dilation",
+      "scope": "Mixed coherent-dissipative intervals; no hardware synthesis",
+      "data_files": [],
+      "source_sha256": "3add168a340888ad4a0013e3c3a82b27912268b95e72c8f86366e35cbb24dc08",
+      "data_sha256": {}
+    },
+    {
+      "number": 4,
+      "stem": "figure04_state_geometry",
+      "evidence_class": "Analytical qubit state-space and spin Q response",
+      "scope": "Exact displayed qubit channel; not a new benchmark",
+      "data_files": [
+        "analytical_minus_circle0.csv",
+        "analytical_minus_circle1.csv",
+        "analytical_minus_circle2.csv",
+        "analytical_plus_circle0.csv",
+        "analytical_plus_circle1.csv",
+        "analytical_plus_circle2.csv",
+        "analytical_reference_circle0.csv",
+        "analytical_reference_circle1.csv",
+        "analytical_reference_circle2.csv",
+        "analytical_spin_phase.csv",
+        "analytical_output_states.csv"
+      ],
+      "source_sha256": "25c5e554935e8a632d156947dc4fa4387772197388bf94ca5a1f98e74883ca55",
+      "data_sha256": {
+        "analytical_minus_circle0.csv": "5c4dbd77dd85019108e551a6b573a092deeaeadce90eff849041c13f45da47e2",
+        "analytical_minus_circle1.csv": "b43ba2d1d8bdad07f861883def3fa7dc714fca91fa23dbaedaab3ed5ee4ee572",
+        "analytical_minus_circle2.csv": "3d43af8132e9b52b90871449bce54efaa78578f5dd8015895c889d86b22970b5",
+        "analytical_plus_circle0.csv": "1745b2c7d0203e2a2c00848a828b6abb961c4e7030104971cc09b1154d9beeaa",
+        "analytical_plus_circle1.csv": "dfc32fee1578abf2f8d929efd6383fc1192ef24d7616ffda3de75bee891de03f",
+        "analytical_plus_circle2.csv": "c32de06bdc29ce78addfb52f60f56f3226d30e09570351e336fc363c091113bb",
+        "analytical_reference_circle0.csv": "797d21c5951ac027474761cccb416a9a1449482d31d663d3c1e029985f1b9d25",
+        "analytical_reference_circle1.csv": "7112ea26fa771766ef1c1a84fd93c1afc1a38deb976b12014d4937c6155de027",
+        "analytical_reference_circle2.csv": "3764c98ebb127c24ebe421215031d722ecfe57712864cb0d014616cd269e3a73",
+        "analytical_spin_phase.csv": "cbf865672563718d61e83e08baab6f7b8b02beca65fa24fd58acfdb8890528f6",
+        "analytical_output_states.csv": "03e3617d6ea325945d0e1c34084c23beea568ada2b2e38e552a6b09f206221a3"
+      }
+    },
+    {
+      "number": 5,
+      "stem": "figure05_ordered_response",
+      "evidence_class": "Analytical polarization response",
+      "scope": "Exact matrix product and derived leading term; no method ranking",
+      "data_files": [
+        "analytical_ordered_surface.csv",
+        "analytical_small_scale.csv"
+      ],
+      "source_sha256": "1aa64d08bf03e45485e6ae0654a0272a1bcbbda326baabf3f34767cc78ca76df",
+      "data_sha256": {
+        "analytical_ordered_surface.csv": "483f57a560007a91af8bcf34b96a90390d04e1db17e78638fe1dfb7d7d1ab2e8",
+        "analytical_small_scale.csv": "da8e6d0bcbd172dd629767c68ea5abeff264176fffb2515ea948514afe456931"
+      }
+    },
+    {
+      "number": 6,
+      "stem": "R1_recorded_error_contrasts",
+      "evidence_class": "Existing empirical aggregates",
+      "scope": "Distinct estimands; seed-clustered intervals",
+      "data_files": [
+        "recorded_error_contrasts.csv"
+      ],
+      "source_sha256": "c9c47896385a6c82f9fc75b2b9a28d599573031d01c1ba6814463b777a49c84e",
+      "data_sha256": {
+        "recorded_error_contrasts.csv": "989fb85f48a929d6513c5c9553d02a751374f37570089909f0cebcca0f823917"
+      }
+    },
+    {
+      "number": 7,
+      "stem": "R3_recorded_physicality_checks",
+      "evidence_class": "Existing empirical aggregates",
+      "scope": "Numerical CP/TP flags; thresholds not inferred",
+      "data_files": [
+        "recorded_physicality_counts.csv"
+      ],
+      "source_sha256": "55708d4428c0242849246d7af263dcf47c041718545497e94436807ce62036dd",
+      "data_sha256": {
+        "recorded_physicality_counts.csv": "7c4f46f3f31fde88953e1784946a05f0b551ae05f8f27f2b0225564fd6a00929"
+      }
+    },
+    {
+      "number": 8,
+      "stem": "R2_recorded_cpu_by_mesh",
+      "evidence_class": "Existing empirical aggregates",
+      "scope": "Quartiles and extrema, not confidence intervals",
+      "data_files": [
+        "recorded_cpu_by_mesh.csv"
+      ],
+      "source_sha256": "85653534cbacb60e8e6594bad2bf5856982d5779cb40a9d27d3bdae28d30e10e",
+      "data_sha256": {
+        "recorded_cpu_by_mesh.csv": "60db1a29eb37b54e646381d028e6d1acb67a30754d62e26caf4c891c4d0364e2"
+      }
+    }
+  ],
+  "visual_review": "All eight figures and thirty pages rendered and inspected; critical equations/plots reviewed at full scale",
+  "generative_quantitative_images": false
+}

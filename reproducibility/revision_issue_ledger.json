@@ -1,0 +1,59 @@
+{
+  "decision": "Author-review major revision; not certified minor or submission-ready",
+  "issues": [
+    {
+      "id": "M1",
+      "severity": "BLOCKING_FOR_OLD_NOVELTY",
+      "concern": "Equivalent earlier Cartan half-space polynomial omitted",
+      "action": "Bellettini-Le Donne (2021) added with exact coordinate bridge; title/abstract/introduction/theorem context/discussion rewritten",
+      "locations": [
+        "Sections 1, 2, 4.3, 9, 10"
+      ],
+      "status": "Attribution corrected; remaining constructive priority not certified"
+    },
+    {
+      "id": "M2",
+      "severity": "MAJOR",
+      "concern": "Insufficient recent comparison",
+      "action": "Expanded 21 to 36 journal sources; 17 from 2021-2026; compared actual objects and information interfaces",
+      "locations": [
+        "Sections 1-2",
+        "Table 1",
+        "References"
+      ],
+      "status": "Addressed within recorded access limits; not exhaustive all-prior-art certification"
+    },
+    {
+      "id": "M3",
+      "severity": "MAJOR",
+      "concern": "Superficial quantum interpretation",
+      "action": "Generator-orbit, Bloch, commutators, commuting null regime, exact dephasing, polarization and spin Q analyses added",
+      "locations": [
+        "Section 7",
+        "Figures 4-5"
+      ],
+      "status": "Analytically addressed; not a new benchmark"
+    },
+    {
+      "id": "M4",
+      "severity": "MAJOR_FOR_UNIVERSAL_SUPERIORITY",
+      "concern": "Not all recent algorithms benchmarked",
+      "action": "Separate literature comparison and tested baselines; retain adverse results and aggregate evidence limits",
+      "locations": [
+        "Sections 2, 8-9"
+      ],
+      "status": "Universal superiority not asserted; empirical scope unchanged"
+    },
+    {
+      "id": "M5",
+      "severity": "UNRESOLVED_SOURCE_DETAIL",
+      "concern": "Apparent boundary discrepancy in accepted text",
+      "action": "Exact diagnostic retained outside main novelty statement; disputed expression not used in proof",
+      "locations": [
+        "MAJOR_REVISION_NOTES.md",
+        "mathematical_bridge_checks.json"
+      ],
+      "status": "Typeset publisher PDF not obtained; no published erratum or original correction asserted"
+    }
+  ]
+}

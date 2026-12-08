@@ -1,0 +1,377 @@
+[
+  {
+    "key": "gks1976",
+    "type": "journal article",
+    "bibliography_latex": "Gorini, V., Kossakowski, A., \\& Sudarshan, E. C. G. (1976). Completely positive dynamical semigroups of $N$-level systems. \\emph{Journal of Mathematical Physics, 17}(5), 821--825. \\url{https://doi.org/10.1063/1.522979}.",
+    "bibliography_number": 1,
+    "primary_locator": "https://doi.org/10.1063/1.522979",
+    "verification": "Publisher DOI and author-hosted publication PDF.",
+    "access_date": "2026-10-17",
+    "review_layer": "inherited source verification from supplied manuscript; not claimed as fresh full-text recheck"
+  },
+  {
+    "key": "lindblad1976",
+    "type": "journal article",
+    "bibliography_latex": "Lindblad, G. (1976). On the generators of quantum dynamical semigroups. \\emph{Communications in Mathematical Physics, 48}, 119--130. \\url{https://doi.org/10.1007/BF01608499}.",
+    "bibliography_number": 2,
+    "primary_locator": "https://doi.org/10.1007/BF01608499",
+    "verification": "Springer / Communications in Mathematical Physics record.",
+    "access_date": "2026-10-17",
+    "review_layer": "inherited source verification from supplied manuscript; not claimed as fresh full-text recheck"
+  },
+  {
+    "key": "koch2022",
+    "type": "journal article",
+    "bibliography_latex": "Koch, C. P., Boscain, U., Calarco, T., Dirr, G., Filipp, S., Glaser, S. J., Kosloff, R., Montangero, S., Schulte-Herbr\\\"uggen, T., Sugny, D., \\& Wilhelm, F. K. (2022). Quantum optimal control in quantum technologies. Strategic report on current status, visions and goals for research in Europe. \\emph{EPJ Quantum Technology, 9}, Article 19. \\url{https://doi.org/10.1140/epjqt/s40507-022-00138-x}.",
+    "bibliography_number": 3,
+    "primary_locator": "https://link.springer.com/article/10.1140/epjqt/s40507-022-00138-x",
+    "verification": "Publisher full text and author list inspected",
+    "semantic_role": "Quantum control context; not the proof of this compiler",
+    "access_date": "2026-10-17",
+    "review_layer": "new major-revision source inspection"
+  },
+  {
+    "key": "appelo2025",
+    "type": "journal article",
+    "bibliography_latex": "Appel\\\"o, D., \\& Cheng, Y. (2025). Kraus is king: High-order completely positive and trace preserving (CPTP) low rank method for the Lindblad master equation. \\emph{Journal of Computational Physics, 534}, Article 114036. \\url{https://doi.org/10.1016/j.jcp.2025.114036}.",
+    "bibliography_number": 4,
+    "primary_locator": "https://doi.org/10.1016/j.jcp.2025.114036",
+    "verification": "Elsevier record and author publication list; volume 534, article 114036.",
+    "access_date": "2026-10-17",
+    "review_layer": "inherited source verification from supplied manuscript; not claimed as fresh full-text recheck"
+  },
+  {
+    "key": "hu2026",
+    "type": "journal article",
+    "bibliography_latex": "Hu, J., Appel\\\"o, D., \\& Cheng, Y. (2026). Arbitrary high order low-rank completely positive and trace preserving (CPTP) schemes for Lindblad equations with time-dependent Hamiltonian. \\emph{Journal of Computational Physics, 566}, Article 115259. \\url{https://doi.org/10.1016/j.jcp.2026.115259}.",
+    "bibliography_number": 5,
+    "primary_locator": "https://doi.org/10.1016/j.jcp.2026.115259",
+    "verification": "Elsevier indexed journal record, DOI and assigned volume 566/article 115259. The December issue is in progress as of the access date; no full-text review of the publisher PDF is claimed.",
+    "access_date": "2026-10-17",
+    "review_layer": "inherited source verification from supplied manuscript; not claimed as fresh full-text recheck"
+  },
+  {
+    "key": "ding2024",
+    "type": "journal article",
+    "bibliography_latex": "Ding, Z., Li, X., \\& Lin, L. (2024). Simulating open quantum systems using Hamiltonian simulations. \\emph{PRX Quantum, 5}(2), 020332. \\url{https://doi.org/10.1103/PRXQuantum.5.020332}.",
+    "bibliography_number": 6,
+    "primary_locator": "https://journals.aps.org/prxquantum/abstract/10.1103/PRXQuantum.5.020332",
+    "verification": "APS article and primary full text inspected",
+    "semantic_role": "Constructive high-order dilation without postselection; not our gate construction",
+    "access_date": "2026-10-17",
+    "review_layer": "new major-revision source inspection"
+  },
+  {
+    "key": "peng2025",
+    "type": "journal article",
+    "bibliography_latex": "Peng, S., Sun, X., Zhao, Q., \\& Zhou, H. (2025). Quantum-trajectory-inspired Lindbladian simulation. \\emph{PRX Quantum, 6}(3), 030358. \\url{https://doi.org/10.1103/ssrs-8x32}.",
+    "bibliography_number": 7,
+    "primary_locator": "https://journals.aps.org/prxquantum/abstract/10.1103/ssrs-8x32",
+    "verification": "APS publisher metadata and abstract inspected",
+    "semantic_role": "Quantum trajectory-inspired approximation and jump-operator gate-complexity dependence",
+    "access_date": "2026-10-17",
+    "review_layer": "new major-revision source inspection"
+  },
+  {
+    "key": "chen1957",
+    "type": "journal article",
+    "bibliography_latex": "Chen, K.-T. (1957). Integration of paths, geometric invariants and a generalized Baker--Hausdorff formula. \\emph{Annals of Mathematics, 65}(1), 163--178. \\url{https://doi.org/10.2307/1969671}.",
+    "bibliography_number": 8,
+    "primary_locator": "https://doi.org/10.2307/1969671",
+    "verification": "Annals of Mathematics / JSTOR journal record.",
+    "access_date": "2026-10-17",
+    "review_layer": "inherited source verification from supplied manuscript; not claimed as fresh full-text recheck"
+  },
+  {
+    "key": "bellettini2021",
+    "type": "journal article",
+    "bibliography_latex": "Bellettini, C., \\& Le Donne, E. (2021). Sets with constant normal in Carnot groups: Properties and examples. \\emph{Commentarii Mathematici Helvetici, 96}(1), 149--198. \\url{https://doi.org/10.4171/CMH/510}.",
+    "bibliography_number": 9,
+    "primary_locator": "https://ems.press/journals/cmh/articles/323505",
+    "verification": "Publisher metadata and UCL accepted full text inspected; published typeset PDF not obtained",
+    "semantic_role": "Known half-space cone, polynomial, and six-factor statement; boundary discrepancy separately recorded",
+    "access_date": "2026-10-17",
+    "review_layer": "new major-revision source inspection"
+  },
+  {
+    "key": "ledonne2021",
+    "type": "journal article",
+    "bibliography_latex": "Le Donne, E., \\& Moisala, T. (2021). Semigenerated Carnot algebras and applications to sub-Riemannian perimeter. \\emph{Mathematische Zeitschrift, 299}, 2257--2285. \\url{https://doi.org/10.1007/s00209-021-02744-4}.",
+    "bibliography_number": 10,
+    "primary_locator": "https://link.springer.com/article/10.1007/s00209-021-02744-4",
+    "verification": "Publisher full text inspected",
+    "semantic_role": "Half-space semigeneration framework",
+    "access_date": "2026-10-17",
+    "review_layer": "new major-revision source inspection"
+  },
+  {
+    "key": "hambly2010",
+    "type": "journal article",
+    "bibliography_latex": "Hambly, B., \\& Lyons, T. (2010). Uniqueness for the signature of a path of bounded variation and the reduced path group. \\emph{Annals of Mathematics, 171}(1), 109--167. \\url{https://doi.org/10.4007/annals.2010.171.109}.",
+    "bibliography_number": 11,
+    "primary_locator": "https://doi.org/10.4007/annals.2010.171.109",
+    "verification": "Annals of Mathematics publisher record.",
+    "access_date": "2026-10-17",
+    "review_layer": "inherited source verification from supplied manuscript; not claimed as fresh full-text recheck"
+  },
+  {
+    "key": "amendola2019",
+    "type": "journal article",
+    "bibliography_latex": "Am\\'endola, C., Friz, P., \\& Sturmfels, B. (2019). Varieties of signature tensors. \\emph{Forum of Mathematics, Sigma, 7}, e10. \\url{https://doi.org/10.1017/fms.2019.3}.",
+    "bibliography_number": 12,
+    "primary_locator": "https://doi.org/10.1017/fms.2019.3",
+    "verification": "Cambridge publisher record and paper inspected",
+    "semantic_role": "Finite signature tensor varieties; not real causal inequalities",
+    "access_date": "2026-10-17",
+    "review_layer": "new major-revision source inspection"
+  },
+  {
+    "key": "friz2024",
+    "type": "journal article",
+    "bibliography_latex": "Friz, P. K., Lyons, T., \\& Seigal, A. (2024). Rectifiable paths with polynomial log-signature are straight lines. \\emph{Bulletin of the London Mathematical Society, 56}(9), 2922--2934. \\url{https://doi.org/10.1112/blms.13110}.",
+    "bibliography_number": 13,
+    "primary_locator": "https://ora.ox.ac.uk/objects/uuid:3021c443-d691-4ad3-8be9-4feb83bc2de2",
+    "verification": "Oxford author archive and Wiley publisher identity checked",
+    "semantic_role": "Polynomial full log-signature rigidity versus finite truncation",
+    "access_date": "2026-10-17",
+    "review_layer": "new major-revision source inspection"
+  },
+  {
+    "key": "ardentov2019",
+    "type": "journal article",
+    "bibliography_latex": "Ardentov, A. A., Le Donne, E., \\& Sachkov, Yu. L. (2019). A sub-Finsler problem on the Cartan group. \\emph{Proceedings of the Steklov Institute of Mathematics, 304}, 42--59. \\url{https://doi.org/10.1134/S0081543819010048}.",
+    "bibliography_number": 14,
+    "primary_locator": "https://doi.org/10.1134/S0081543819010048",
+    "verification": "Springer journal record, English edition pages 42-59.",
+    "access_date": "2026-10-17",
+    "review_layer": "inherited source verification from supplied manuscript; not claimed as fresh full-text recheck"
+  },
+  {
+    "key": "magnus1954",
+    "type": "journal article",
+    "bibliography_latex": "Magnus, W. (1954). On the exponential solution of differential equations for a linear operator. \\emph{Communications on Pure and Applied Mathematics, 7}(4), 649--673. \\url{https://doi.org/10.1002/cpa.3160070404}.",
+    "bibliography_number": 15,
+    "primary_locator": "https://doi.org/10.1002/cpa.3160070404",
+    "verification": "Journal DOI and CERN bibliographic record; full publisher text was not accessible.",
+    "access_date": "2026-10-17",
+    "review_layer": "inherited source verification from supplied manuscript; not claimed as fresh full-text recheck"
+  },
+  {
+    "key": "blanes2009",
+    "type": "journal article",
+    "bibliography_latex": "Blanes, S., Casas, F., Oteo, J. A., \\& Ros, J. (2009). The Magnus expansion and some of its applications. \\emph{Physics Reports, 470}(5--6), 151--238. \\url{https://doi.org/10.1016/j.physrep.2008.11.001}.",
+    "bibliography_number": 16,
+    "primary_locator": "https://doi.org/10.1016/j.physrep.2008.11.001",
+    "verification": "Elsevier journal metadata and published review identity.",
+    "access_date": "2026-10-17",
+    "review_layer": "inherited source verification from supplied manuscript; not claimed as fresh full-text recheck"
+  },
+  {
+    "key": "alvermann2011",
+    "type": "journal article",
+    "bibliography_latex": "Alvermann, A., \\& Fehske, H. (2011). High-order commutator-free exponential time-propagation of driven quantum systems. \\emph{Journal of Computational Physics, 230}(15), 5930--5956. \\url{https://doi.org/10.1016/j.jcp.2011.04.006}.",
+    "bibliography_number": 17,
+    "primary_locator": "https://doi.org/10.1016/j.jcp.2011.04.006",
+    "verification": "Elsevier journal issue record and author final-publication metadata.",
+    "access_date": "2026-10-17",
+    "review_layer": "inherited source verification from supplied manuscript; not claimed as fresh full-text recheck"
+  },
+  {
+    "key": "ture2026",
+    "type": "journal article",
+    "bibliography_latex": "Ture, T. M., Hyeon, C., \\& Jang, S. J. (2026). A simple fourth order propagator based on the Magnus expansion in the Liouville space: Application to a $\\Lambda$-system and assessment of the rotating wave approximation. \\emph{The Journal of Chemical Physics, 164}(5), 054114. \\url{https://doi.org/10.1063/5.0314773}.",
+    "bibliography_number": 18,
+    "primary_locator": "https://doi.org/10.1063/5.0314773",
+    "verification": "OSTI accepted manuscript and journal metadata inspected; DOI redirects to AIP volume164/issue5/054114; AIP page access blocked",
+    "semantic_role": "Fourth-order Liouville Magnus and Lambda-system comparison; no broad CPTP assertion",
+    "access_date": "2026-10-17",
+    "review_layer": "new major-revision source inspection"
+  },
+  {
+    "key": "cao2025",
+    "type": "journal article",
+    "bibliography_latex": "Cao, Y., \\& Lu, J. (2025). Structure-preserving numerical schemes for Lindblad equations. \\emph{Journal of Scientific Computing, 102}, Article 27. \\url{https://doi.org/10.1007/s10915-024-02707-x}.",
+    "bibliography_number": 19,
+    "primary_locator": "https://doi.org/10.1007/s10915-024-02707-x",
+    "verification": "Springer journal record, volume 102, article 27, issue year 2025.",
+    "access_date": "2026-10-17",
+    "review_layer": "inherited source verification from supplied manuscript; not claimed as fresh full-text recheck"
+  },
+  {
+    "key": "chen2026",
+    "type": "journal article",
+    "bibliography_latex": "Chen, H., Borz\\`i, A., Jankovi\\'c, D., Hartmann, J.-G., \\& Hervieux, P.-A. (2026). Full- and low-rank exponential Euler integrators for the Lindblad equation. \\emph{SIAM Journal on Scientific Computing, 48}(1), A1--A26. \\url{https://doi.org/10.1137/24M1690795}.",
+    "bibliography_number": 20,
+    "primary_locator": "https://doi.org/10.1137/24M1690795",
+    "verification": "Author-institution KIT publication record 1000190265 and SIAM DOI.",
+    "access_date": "2026-10-17",
+    "review_layer": "inherited source verification from supplied manuscript; not claimed as fresh full-text recheck"
+  },
+  {
+    "key": "wong2024",
+    "type": "journal article",
+    "bibliography_latex": "Wonglakhon, N., Wiseman, H. M., \\& Chantasri, A. (2024). Completely positive trace-preserving maps for higher-order unraveling of Lindblad master equations. \\emph{Physical Review A, 110}(6), 062207. \\url{https://doi.org/10.1103/PhysRevA.110.062207}.",
+    "bibliography_number": 21,
+    "primary_locator": "https://journals.aps.org/pra/abstract/10.1103/PhysRevA.110.062207",
+    "verification": "APS journal metadata and abstract inspected",
+    "semantic_role": "Higher-order unraveling and average CPTP approximation",
+    "access_date": "2026-10-17",
+    "review_layer": "new major-revision source inspection"
+  },
+  {
+    "key": "huang2025",
+    "type": "journal article",
+    "bibliography_latex": "Huang, J.-C., Li, H.-E., Wang, Y.-C., Zhang, G.-Z., Li, J., \\& Hu, H.-S. (2025). Towards robust variational quantum simulation of Lindblad dynamics via stochastic Magnus expansion. \\emph{PRX Quantum, 6}(4), 040312. \\url{https://doi.org/10.1103/yyln-q22s}.",
+    "bibliography_number": 22,
+    "primary_locator": "https://journals.aps.org/prxquantum/abstract/10.1103/yyln-q22s",
+    "verification": "APS publisher author list, metadata, and abstract inspected",
+    "semantic_role": "Stochastic Magnus variational approximation; distinct stochastic object",
+    "access_date": "2026-10-17",
+    "review_layer": "new major-revision source inspection"
+  },
+  {
+    "key": "borras2025",
+    "type": "journal article",
+    "bibliography_latex": "Borras, E., \\& Marvian, M. (2025). Quantum algorithm to simulate Lindblad master equations. \\emph{Physical Review Research, 7}(2), 023076. \\url{https://doi.org/10.1103/PhysRevResearch.7.023076}.",
+    "bibliography_number": 23,
+    "primary_locator": "https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.7.023076",
+    "verification": "APS journal metadata and primary paper inspected",
+    "semantic_role": "Randomized digital simulation under specified dissipator access",
+    "access_date": "2026-10-17",
+    "review_layer": "new major-revision source inspection"
+  },
+  {
+    "key": "malvetti2025",
+    "type": "journal article",
+    "bibliography_latex": "Malvetti, E., vom Ende, F., Dirr, G., \\& Schulte-Herbr\\\"uggen, T. (2025). Reachability, coolability, and stabilizability of open Markovian quantum systems with fast unitary control. \\emph{SIAM Journal on Control and Optimization, 63}(1), S53--S81. \\url{https://doi.org/10.1137/23M1594467}.",
+    "bibliography_number": 24,
+    "primary_locator": "https://doi.org/10.1137/23M1594467",
+    "verification": "SIAM record and author manuscript inspected; online December2024, issue year2025",
+    "semantic_role": "Arbitrary fast unitary control and eigenvalue reachability; stronger than one-axis control",
+    "access_date": "2026-10-17",
+    "review_layer": "new major-revision source inspection"
+  },
+  {
+    "key": "huang2022",
+    "type": "journal article",
+    "bibliography_latex": "Huang, Q., \\& Mendl, C. B. (2022). Classical simulation of quantum circuits using a multiqubit Bloch vector representation of density matrices. \\emph{Physical Review A, 105}(2), 022409. \\url{https://doi.org/10.1103/PhysRevA.105.022409}.",
+    "bibliography_number": 25,
+    "primary_locator": "https://journals.aps.org/pra/abstract/10.1103/PhysRevA.105.022409",
+    "verification": "APS identity and abstract inspected",
+    "semantic_role": "Bloch density-matrix representation",
+    "access_date": "2026-10-17",
+    "review_layer": "new major-revision source inspection"
+  },
+  {
+    "key": "kimura2003",
+    "type": "journal article",
+    "bibliography_latex": "Kimura, G. (2003). The Bloch vector for $N$-level systems. \\emph{Physics Letters A, 314}(5--6), 339--349. \\url{https://doi.org/10.1016/S0375-9601(03)00941-1}.",
+    "bibliography_number": 26,
+    "primary_locator": "https://www.sciencedirect.com/science/article/pii/S0375960103009411",
+    "verification": "Publisher title, author, volume, issue, pages, DOI checked",
+    "semantic_role": "N-level Bloch domain is not an unconstrained 3D ball",
+    "access_date": "2026-10-17",
+    "review_layer": "new major-revision source inspection"
+  },
+  {
+    "key": "rundle2021",
+    "type": "journal article",
+    "bibliography_latex": "Rundle, R. P., \\& Everitt, M. J. (2021). Overview of the phase space formulation of quantum mechanics with application to quantum technologies. \\emph{Advanced Quantum Technologies, 4}(6), 2100016. \\url{https://doi.org/10.1002/qute.202100016}.",
+    "bibliography_number": 27,
+    "primary_locator": "https://research-information.bris.ac.uk/ws/portalfiles/portal/286408016/Full_text_PDF_final_published_version_.pdf",
+    "verification": "Published Wiley journal PDF in Bristol archive inspected",
+    "semantic_role": "Spin phase-space conventions and observables; normalized qubit expression derived explicitly",
+    "access_date": "2026-10-17",
+    "review_layer": "new major-revision source inspection"
+  },
+  {
+    "key": "lyons1998",
+    "type": "journal article",
+    "bibliography_latex": "Lyons, T. J. (1998). Differential equations driven by rough signals. \\emph{Revista Matem\\'atica Iberoamericana, 14}(2), 215--310. \\url{https://doi.org/10.4171/RMI/240}.",
+    "bibliography_number": 28,
+    "primary_locator": "https://doi.org/10.4171/RMI/240",
+    "verification": "EMS Press journal record.",
+    "access_date": "2026-10-17",
+    "review_layer": "inherited source verification from supplied manuscript; not claimed as fresh full-text recheck"
+  },
+  {
+    "key": "friz2008",
+    "type": "journal article",
+    "bibliography_latex": "Friz, P., \\& Victoir, N. (2008). Euler estimates for rough differential equations. \\emph{Journal of Differential Equations, 244}(2), 388--412. \\url{https://doi.org/10.1016/j.jde.2007.10.008}.",
+    "bibliography_number": 29,
+    "primary_locator": "https://doi.org/10.1016/j.jde.2007.10.008",
+    "verification": "Elsevier journal record and published-paper identity.",
+    "access_date": "2026-10-17",
+    "review_layer": "inherited source verification from supplied manuscript; not claimed as fresh full-text recheck"
+  },
+  {
+    "key": "doss1977",
+    "type": "journal article",
+    "bibliography_latex": "Doss, H. (1977). Liens entre \\'{e}quations diff\\'{e}rentielles stochastiques et ordinaires. \\emph{Annales de l'Institut Henri Poincar\\'e, Section B: Calcul des Probabilit\\'es et Statistiques, 13}(2), 99--125. \\url{https://www.numdam.org/item/AIHPB_1977__13_2_99_0/}.",
+    "bibliography_number": 30,
+    "primary_locator": "https://www.numdam.org/item/AIHPB_1977__13_2_99_0/",
+    "verification": "Numdam full journal metadata, no DOI invented.",
+    "access_date": "2026-10-17",
+    "review_layer": "inherited source verification from supplied manuscript; not claimed as fresh full-text recheck"
+  },
+  {
+    "key": "higham2005",
+    "type": "journal article",
+    "bibliography_latex": "Higham, N. J. (2005). The scaling and squaring method for the matrix exponential revisited. \\emph{SIAM Journal on Matrix Analysis and Applications, 26}(4), 1179--1193. \\url{https://doi.org/10.1137/04061101X}.",
+    "bibliography_number": 31,
+    "primary_locator": "https://doi.org/10.1137/04061101X",
+    "verification": "Author-hosted published SIAM J. Matrix Anal. Appl. PDF; not confused with the later SIAM Review reprint.",
+    "access_date": "2026-10-17",
+    "review_layer": "inherited source verification from supplied manuscript; not claimed as fresh full-text recheck"
+  },
+  {
+    "key": "almohy2011",
+    "type": "journal article",
+    "bibliography_latex": "Al-Mohy, A. H., \\& Higham, N. J. (2011). Computing the action of the matrix exponential, with an application to exponential integrators. \\emph{SIAM Journal on Scientific Computing, 33}(2), 488--511. \\url{https://doi.org/10.1137/100788860}.",
+    "bibliography_number": 32,
+    "primary_locator": "https://doi.org/10.1137/100788860",
+    "verification": "University of Manchester repository and published SIAM PDF.",
+    "access_date": "2026-10-17",
+    "review_layer": "inherited source verification from supplied manuscript; not claimed as fresh full-text recheck"
+  },
+  {
+    "key": "choi1975",
+    "type": "journal article",
+    "bibliography_latex": "Choi, M.-D. (1975). Completely positive linear maps on complex matrices. \\emph{Linear Algebra and its Applications, 10}(3), 285--290. \\url{https://doi.org/10.1016/0024-3795(75)90075-0}.",
+    "bibliography_number": 33,
+    "primary_locator": "https://doi.org/10.1016/0024-3795(75)90075-0",
+    "verification": "Elsevier journal record.",
+    "access_date": "2026-10-17",
+    "review_layer": "inherited source verification from supplied manuscript; not claimed as fresh full-text recheck"
+  },
+  {
+    "key": "stinespring1955",
+    "type": "journal article",
+    "bibliography_latex": "Stinespring, W. F. (1955). Positive functions on $C^*$-algebras. \\emph{Proceedings of the American Mathematical Society, 6}(2), 211--216. \\url{https://doi.org/10.1090/S0002-9939-1955-0069403-4}.",
+    "bibliography_number": 34,
+    "primary_locator": "https://doi.org/10.1090/S0002-9939-1955-0069403-4",
+    "verification": "American Mathematical Society journal record.",
+    "access_date": "2026-10-17",
+    "review_layer": "inherited source verification from supplied manuscript; not claimed as fresh full-text recheck"
+  },
+  {
+    "key": "efron1979",
+    "type": "journal article",
+    "bibliography_latex": "Efron, B. (1979). Bootstrap methods: Another look at the jackknife. \\emph{The Annals of Statistics, 7}(1), 1--26. \\url{https://doi.org/10.1214/aos/1176344552}.",
+    "bibliography_number": 35,
+    "primary_locator": "https://doi.org/10.1214/aos/1176344552",
+    "verification": "Institute of Mathematical Statistics / Project Euclid journal record.",
+    "access_date": "2026-10-17",
+    "review_layer": "inherited source verification from supplied manuscript; not claimed as fresh full-text recheck"
+  },
+  {
+    "key": "field2007",
+    "type": "journal article",
+    "bibliography_latex": "Field, C. A., \\& Welsh, A. H. (2007). Bootstrapping clustered data. \\emph{Journal of the Royal Statistical Society, Series B: Statistical Methodology, 69}(3), 369--390. \\url{https://doi.org/10.1111/j.1467-9868.2007.00593.x}.",
+    "bibliography_number": 36,
+    "primary_locator": "https://doi.org/10.1111/j.1467-9868.2007.00593.x",
+    "verification": "Oxford Academic journal metadata and JSTOR published PDF.",
+    "access_date": "2026-10-17",
+    "review_layer": "inherited source verification from supplied manuscript; not claimed as fresh full-text recheck"
+  }
+]

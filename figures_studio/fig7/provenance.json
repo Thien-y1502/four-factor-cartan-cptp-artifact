@@ -1,0 +1,28 @@
+{
+  "stem": "fig7",
+  "preset": "elsevier_cassc",
+  "style_version": "V2_LaTeX_Serif_Ortho",
+  "generated_utc": "2026-12-08T19:00:12.547492+00:00",
+  "dpi_png": 600,
+  "outputs": {
+    "pdf": {
+      "file": "fig7.pdf",
+      "sha256": "7fd192c6a1c5d7c13b118c3a4e5932df8439c23e62195ddf1604e0aba3e65161"
+    },
+    "svg": {
+      "file": "fig7.svg",
+      "sha256": "292e7e4a95f0722eda21d7de2bf0a005553d91f5bb388389e2084e944c2b6a01"
+    },
+    "png": {
+      "file": "fig7.png",
+      "sha256": "842d4aeae761ab32cc0777394b015ae970b7039be4ad44bbd5d70f46aa504262"
+    }
+  },
+  "source_csvs": [
+    {
+      "path": "plot_data.csv",
+      "sha256": "7c4f46f3f31fde88953e1784946a05f0b551ae05f8f27f2b0225564fd6a00929"
+    }
+  ],
+  "notes": "V2 Fig 7 recorded physicality diagnostic counts (elsevier_cassc STIX)"
+}

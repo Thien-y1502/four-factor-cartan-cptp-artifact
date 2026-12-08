@@ -1,0 +1,81 @@
+{
+  "evidence_type": "Deterministic evaluation of a displayed analytical specialization; not a benchmark rerun",
+  "model": "L(rho)=(Z rho Z-rho)/2, H=X/2, H0=0; gamma=1, hbar=1",
+  "fixed_parameters": {
+    "h": 1.2,
+    "eta": 0.8,
+    "input_r": [
+      0,
+      1,
+      0
+    ]
+  },
+  "exact_formula": "F_pm=Rx(-/+eta) exp(h G0 +/-2 eta Ax) Rx(-/+eta)",
+  "output_r_plus": [
+    0.0,
+    0.3669385895082809,
+    -0.06519056827657232
+  ],
+  "output_r_minus": [
+    0.0,
+    0.3669385895082809,
+    0.06519056827657232
+  ],
+  "polarization_difference": -0.13038113655314465,
+  "Q_normalization": [
+    0.9999999999999999,
+    1.0000000000000002
+  ],
+  "max_Bloch_Liouville_difference": 4.274358644806853e-15,
+  "minimum_tested_Choi_eigenvalue": 1.0144468461425968e-06,
+  "max_tested_singular_value": 0.9999583654152525,
+  "max_trace_preservation_residual": 3.444376352465766e-16,
+  "max_reflection_symmetry_residual": 0.0,
+  "max_output_Bloch_length_difference": 0.0,
+  "max_zero_noise_identity_residual": 2.445528052710293e-15,
+  "surface_grid": {
+    "rows": 31,
+    "columns": 31,
+    "h": [
+      0.05,
+      1.5
+    ],
+    "eta": [
+      0.05,
+      1.5
+    ]
+  },
+  "phase_grid": {
+    "rows": 25,
+    "columns": 49,
+    "theta": [
+      0,
+      "pi"
+    ],
+    "phi": [
+      0,
+      "2pi"
+    ]
+  },
+  "interpolation": "Straight grid patches for display only; no inferred experimental samples",
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "data_sha256": {
+    "analytical_plus_circle2.csv": "c32de06bdc29ce78addfb52f60f56f3226d30e09570351e336fc363c091113bb",
+    "analytical_ordered_surface.csv": "483f57a560007a91af8bcf34b96a90390d04e1db17e78638fe1dfb7d7d1ab2e8",
+    "analytical_minus_circle2.csv": "3d43af8132e9b52b90871449bce54efaa78578f5dd8015895c889d86b22970b5",
+    "analytical_plus_circle0.csv": "1745b2c7d0203e2a2c00848a828b6abb961c4e7030104971cc09b1154d9beeaa",
+    "analytical_minus_circle1.csv": "b43ba2d1d8bdad07f861883def3fa7dc714fca91fa23dbaedaab3ed5ee4ee572",
+    "analytical_minus_circle0.csv": "5c4dbd77dd85019108e551a6b573a092deeaeadce90eff849041c13f45da47e2",
+    "analytical_reference_circle0.csv": "797d21c5951ac027474761cccb416a9a1449482d31d663d3c1e029985f1b9d25",
+    "analytical_plus_circle1.csv": "dfc32fee1578abf2f8d929efd6383fc1192ef24d7616ffda3de75bee891de03f",
+    "analytical_reference_circle2.csv": "3764c98ebb127c24ebe421215031d722ecfe57712864cb0d014616cd269e3a73",
+    "analytical_small_scale.csv": "da8e6d0bcbd172dd629767c68ea5abeff264176fffb2515ea948514afe456931",
+    "analytical_spin_phase.csv": "cbf865672563718d61e83e08baab6f7b8b02beca65fa24fd58acfdb8890528f6",
+    "analytical_reference_circle1.csv": "7112ea26fa771766ef1c1a84fd93c1afc1a38deb976b12014d4937c6155de027",
+    "analytical_output_states.csv": "03e3617d6ea325945d0e1c34084c23beea568ada2b2e38e552a6b09f206221a3"
+  }
+}

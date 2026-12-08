@@ -1,0 +1,28 @@
+{
+  "stem": "fig8",
+  "preset": "elsevier_cassc",
+  "style_version": "V2_LaTeX_Serif_Ortho",
+  "generated_utc": "2026-12-08T19:00:14.434571+00:00",
+  "dpi_png": 600,
+  "outputs": {
+    "pdf": {
+      "file": "fig8.pdf",
+      "sha256": "0f9905492c38e1569b02ebf3e0fa85d0400af4333456de5a215d4b451a788cab"
+    },
+    "svg": {
+      "file": "fig8.svg",
+      "sha256": "1b35c8c05e1101eaab9b151b480ff3d0d5f6265ca927befc06b3730a41c20f1d"
+    },
+    "png": {
+      "file": "fig8.png",
+      "sha256": "a03cc352319e99236a46d5509e4962b6d3906980a45835f442a00f81ce987a7d"
+    }
+  },
+  "source_csvs": [
+    {
+      "path": "plot_data.csv",
+      "sha256": "60db1a29eb37b54e646381d028e6d1acb67a30754d62e26caf4c891c4d0364e2"
+    }
+  ],
+  "notes": "V2 Fig 8 inclusive CPU ratio by mesh (elsevier_cassc STIX)"
+}

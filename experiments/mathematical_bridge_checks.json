@@ -1,0 +1,36 @@
+{
+  "polynomial_bridge": "-(-M*h**3 + 12*d**2 + h**2*q**2)/2",
+  "polynomial_bridge_verified": true,
+  "paper2021_boundary_test": {
+    "source": "UCL accepted manuscript of Bellettini-Le Donne (2021), equations 5.1-5.5, Proposition 5.7",
+    "word": "exp(a X1) exp(h X2) exp(-a X1)",
+    "endpoint": [
+      "0",
+      "h",
+      "-a*h",
+      "a**2*h/2",
+      "a*h**2/2"
+    ],
+    "P": "0",
+    "printed_extra_constraint": "-a*h**2/2",
+    "status": "apparent boundary discrepancy in inspected accepted manuscript; published PDF unavailable; not asserted as a published erratum"
+  },
+  "bloch_dephasing": {
+    "G": "Matrix([[-gamma, 0, 0], [0, -gamma, 0], [0, 0, 0]])",
+    "Omega": "Matrix([[0, 0, 0], [0, 0, -1], [0, 1, 0]])",
+    "K": "Matrix([[0, 0, 0], [0, 0, gamma], [0, gamma, 0]])",
+    "J": "Matrix([[0, 0, 0], [0, 2*gamma, 0], [0, 0, -2*gamma]])",
+    "D": "Matrix([[0, 0, 0], [0, 0, gamma**2], [0, -gamma**2, 0]])",
+    "fourth_commutator": "[J,Omega] = -4 K",
+    "conjugation_checked": true,
+    "observable_difference_leading": "-2*d*gamma**2",
+    "affine_plus_moments": [
+      "h",
+      "0",
+      "0",
+      "a**2*h/3",
+      "a*h**2/6"
+    ]
+  },
+  "scope": "Exact symbolic calculations, not independent empirical replication and not proof of publication priority."
+}

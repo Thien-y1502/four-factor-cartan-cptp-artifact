@@ -1,0 +1,28 @@
+{
+  "stem": "fig6",
+  "preset": "elsevier_cassc",
+  "style_version": "V2_LaTeX_Serif_Ortho",
+  "generated_utc": "2026-12-08T19:00:10.690657+00:00",
+  "dpi_png": 600,
+  "outputs": {
+    "pdf": {
+      "file": "fig6.pdf",
+      "sha256": "9134bfedd9233c82013816286d10d649258ebfd982ad82f51d4b6885f1282aed"
+    },
+    "svg": {
+      "file": "fig6.svg",
+      "sha256": "6f794c2b6c6144befdfce7d00d2ae38ac9197acec88486656b36802694f5bb21"
+    },
+    "png": {
+      "file": "fig6.png",
+      "sha256": "ea5edb1adfd2eab78b262d9e972a413bbfa6730108756c25dd7a049c3a5e56f9"
+    }
+  },
+  "source_csvs": [
+    {
+      "path": "plot_data.csv",
+      "sha256": "989fb85f48a929d6513c5c9553d02a751374f37570089909f0cebcca0f823917"
+    }
+  ],
+  "notes": "V2 Fig 6 recorded error contrasts (elsevier_cassc STIX)"
+}
