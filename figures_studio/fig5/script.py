@@ -32,7 +32,7 @@ lead_v = np.array([float(r["leading"]) for r in sc_rows])
 res_v = np.array([float(r["residual"]) for r in sc_rows])
 
 preset = qk.apply_style("elsevier_cassc", base_font=9.8, title_font=10.2, tick_font=9.0, legend_font=8.8)
-fig = plt.figure(figsize=(preset["width_2col"], 3.30), constrained_layout=True)
+fig = plt.figure(figsize=(preset["width_2col"], 3.50), constrained_layout=True)
 gs = fig.add_gridspec(1, 2, width_ratios=[1.05, 1.0])
 
 # Panel (a): 3D ordered response surface
@@ -63,7 +63,7 @@ ax2.xaxis.set_minor_formatter(NullFormatter())
 ax2.set_xlabel(r"Joint scale $h = \eta = \varepsilon$")
 ax2.set_ylabel(r"Magnitude")
 ax2.set_title(r"(b) Joint Small-Scale Response")
-ax2.legend(loc="upper left", fontsize=8.6)
+qk.place_top_legend(fig, ncol=3, y=1.01, fontsize=8.8)
 
 qk.ortho_callout(
     ax2,

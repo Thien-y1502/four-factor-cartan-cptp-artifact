@@ -27,7 +27,7 @@ def load_xyz(name: str):
     )
 
 preset = qk.apply_style("elsevier_cassc", base_font=9.8, title_font=10.2, tick_font=9.0, legend_font=8.8)
-fig = plt.figure(figsize=(preset["width_2col"], 3.30), constrained_layout=True)
+fig = plt.figure(figsize=(preset["width_2col"], 3.50), constrained_layout=True)
 gs = fig.add_gridspec(1, 2, width_ratios=[1.0, 1.15])
 
 # Panel (a): 3D Bloch sphere transformed great circles
@@ -56,7 +56,6 @@ ax1.set_ylabel(r"$r_y$", labelpad=2)
 ax1.zaxis.set_rotate_label(False)
 ax1.set_zlabel(r"$r_z$", rotation=0, labelpad=4)
 ax1.set_title(r"(a) Bloch-Channel Action ($\rho_y$ outputs)")
-ax1.legend(loc="upper left", ncol=2, fontsize=8.8)
 
 # Panel (b): Spin phase-space contrast 4*pi*Delta Q
 ax2 = fig.add_subplot(gs[0, 1])
@@ -79,6 +78,7 @@ ax2.set_yticks([0.0, 0.5, 1.0])
 ax2.set_xlabel(r"$\varphi / \pi$")
 ax2.set_ylabel(r"$\vartheta / \pi$")
 ax2.set_title(r"(b) Spin Phase-Space Contrast ($49\times 25$)")
+qk.place_top_legend(fig, ncol=2, y=1.01, fontsize=9.0)
 
 qk.export_figure(
     fig,

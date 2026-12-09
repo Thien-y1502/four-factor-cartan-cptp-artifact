@@ -2,20 +2,20 @@
   "stem": "fig4",
   "preset": "elsevier_cassc",
   "style_version": "V2_LaTeX_Serif_Ortho",
-  "generated_utc": "2026-12-08T19:01:44.139294+00:00",
+  "generated_utc": "2026-12-09T03:04:41.126581+00:00",
   "dpi_png": 600,
   "outputs": {
     "pdf": {
       "file": "fig4.pdf",
-      "sha256": "952351b76c7e58db73ced52931419700d88e3034d952fded4ac5af96f48b12f8"
+      "sha256": "5cdd62ddb9e0b728e74a7a4854a2b4d79f9c56e43c7250f4fbb92ba5f261e116"
     },
     "svg": {
       "file": "fig4.svg",
-      "sha256": "1303ea6b214a3ef82eca203b5497993442186910bb890cc8df25bbae8969305c"
+      "sha256": "3c657f6667ce144a930e6cbef12cc0e473866acfdcb15eb2cdf1c086edfc530a"
     },
     "png": {
       "file": "fig4.png",
-      "sha256": "f6514d4dfbd8a71c87b7290beb9886a2ea9dd9f7ca3641ba03cf4366c134635f"
+      "sha256": "c92d65c1d3955a71666239c1f898266e6cc8169aec6aada8e18031f4e77ce761"
     }
   },
   "source_csvs": [

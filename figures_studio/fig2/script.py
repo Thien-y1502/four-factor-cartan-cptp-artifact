@@ -32,7 +32,7 @@ with csv_path.open("w", newline="", encoding="utf-8") as f:
         w.writerow([f"{rr:.6f}", f"{cs:.8f}", f"{ch:.8f}"])
 
 preset = qk.apply_style("elsevier_cassc", base_font=9.8, title_font=10.2, tick_font=9.2, legend_font=8.8)
-fig, ax = plt.subplots(figsize=(preset["width_1col"] * 1.15, 3.10), constrained_layout=True)
+fig, ax = plt.subplots(figsize=(preset["width_1col"] * 1.15, 3.30), constrained_layout=True)
 
 ax.plot(r_src, c_src, color=qk.OI["blue"], linewidth=2.1, label=r"Analytical source $c(r) = -4r^3 + \frac{11}{2}r^2 - \frac{3}{2}r$")
 ax.plot(r_rep, c_rep, color=qk.OI["orange"], marker="s", linestyle="-", linewidth=1.9, label=r"Two-piece representative $\widehat{c}(r)$")
@@ -53,7 +53,7 @@ ax.set_yticks([-0.3, 0.0, 0.3])
 ax.set_xlabel(r"Nondimensionalized physical time $r$")
 ax.set_ylabel(r"Cumulative control")
 ax.set_title(r"Exact Step-Three Signature Replacement ($\beta > 0$)")
-ax.legend(loc="upper right", fontsize=8.6)
+qk.place_top_legend(fig, ncol=1, y=1.01, fontsize=8.8)
 
 qk.export_figure(
     fig,

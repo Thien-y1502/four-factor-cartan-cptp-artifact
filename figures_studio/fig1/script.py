@@ -39,7 +39,7 @@ with csv_path.open("w", newline="", encoding="utf-8") as f:
         w.writerow([f"{rr:.2f}", f"{kb:.8f}", f"{ki:.8f}"])
 
 preset = qk.apply_style("elsevier_cassc", base_font=9.8, title_font=10.2, tick_font=9.2, legend_font=8.8)
-fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(preset["width_2col"], 3.25), constrained_layout=True)
+fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(preset["width_2col"], 3.45), constrained_layout=True)
 
 # Panel (a): Normalized exact image Q^2 + Dn^2 <= 1
 ax1.fill(Q_circ, Dn_circ, color=qk.OI["blue_bg"], alpha=0.9, zorder=1)
@@ -80,7 +80,7 @@ ax2.set_yticks([-2, 0, 2])
 ax2.set_xlabel(r"Physical time $r$")
 ax2.set_ylabel(r"Representative $\widehat{c}(r)$")
 ax2.set_title(r"(b) Analytical Representatives ($h=M=1$)")
-ax2.legend(loc="upper left", fontsize=8.6)
+qk.place_top_legend(fig, ncol=2, y=1.01, fontsize=8.8)
 
 qk.export_figure(
     fig,

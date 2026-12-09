@@ -1,8 +1,8 @@
-# Four-Factor Realization of Time-Monotone Signatures for CPTP Quantum Propagation
+# Four-Factor Realization of Time-Monotone Signatures for CPTP Quantum Propagation — Reproducibility & Figure Artifact
 
 **Public Reproducibility Code, Benchmark Data, and Publication Figure Artifact (`v1.0.0`)**
 
-Symbolic Cartan semigroup bridges, exact four-factor GKSL-CPTP realization scripts, resolved-reference convergence ablations, Bloch/spin phase-space evaluators, archived finite-grid records, and V2 vector figures.
+Four-factor Cartan realization scripts, resolved convergence benchmark, and figure pipelines.
 
 ## Repository Structure
 

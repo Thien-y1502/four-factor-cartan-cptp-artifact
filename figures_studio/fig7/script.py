@@ -25,7 +25,7 @@ tp_y = np.array([float(r["tp_y"]) for r in rows])
 y_base = np.array([float(r["y"]) for r in rows])
 
 preset = qk.apply_style("elsevier_cassc", base_font=9.8, title_font=10.2, tick_font=9.2, legend_font=8.8)
-fig, ax = plt.subplots(figsize=(preset["width_1col"] * 1.15, 2.95), constrained_layout=True)
+fig, ax = plt.subplots(figsize=(preset["width_1col"] * 1.15, 3.20), constrained_layout=True)
 
 ax.scatter(cp_x, cp_y, color=qk.OI["blue"], marker="o", s=54, label="CP diagnostic flags", zorder=5)
 ax.scatter(tp_x, tp_y, color=qk.OI["orange"], marker="s", s=50, label="TP diagnostic flags", zorder=5)
@@ -55,7 +55,7 @@ ax.set_yticks([1, 2, 3, 4, 5])
 ax.set_yticklabels(["Joint-log\ndiagnostic", "Exponential\nmidpoint", "PL4 replay", "Step2\ncompiler", "Step3\ncompiler"])
 ax.set_xlabel("Recorded diagnostic flags (out of 2,250 outcomes per method)")
 ax.set_title("Numerical Complete-Positivity and Trace-Preservation Checks")
-ax.legend(loc="upper right", fontsize=8.8)
+qk.place_top_legend(fig, ncol=2, y=1.01, fontsize=8.8)
 
 qk.export_figure(
     fig,
