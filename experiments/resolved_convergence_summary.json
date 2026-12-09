@@ -1,0 +1,22 @@
+{
+  "smooth_oscillatory_qubit": {
+    "ref_self_err": 4.0329931561866056e-08,
+    "N4_ratio_pl4_over_step3": 7.11955809000602,
+    "N16_ratio_pl4_over_step3": 52.95752485948869,
+    "N64_ratio_pl4_over_step3": 289.4906252495406,
+    "N64_err_step3": 1.928050349220407e-08,
+    "N64_err_pl4": 5.581525011084106e-06,
+    "N64_err_step2": 6.004966112242633e-05,
+    "min_choi_step3_all": 0.02824518996164381
+  },
+  "rough_jump_2qubit_ising": {
+    "ref_self_err": 0.00011190954072405706,
+    "N4_ratio_pl4_over_step3": 0.15704172125339258,
+    "N16_ratio_pl4_over_step3": 0.13485869769186182,
+    "N64_ratio_pl4_over_step3": 1.2902731249059387,
+    "N64_err_step3": 0.0003307050795183644,
+    "N64_err_pl4": 0.000426699876372427,
+    "N64_err_step2": 0.00033736114232188285,
+    "min_choi_step3_all": 1.7221141799903813e-05
+  }
+}

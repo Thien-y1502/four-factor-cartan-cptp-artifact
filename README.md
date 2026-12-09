@@ -2,7 +2,7 @@
 
 **Public Reproducibility Code, Benchmark Data, and Publication Figure Artifact (`v1.0.0`)**
 
-Symbolic Cartan semigroup bridges, exact four-factor GKSL-CPTP realization scripts, Bloch/spin phase-space evaluators, archived finite-grid records, and V2 vector figures.
+Symbolic Cartan semigroup bridges, exact four-factor GKSL-CPTP realization scripts, resolved-reference convergence ablations, Bloch/spin phase-space evaluators, archived finite-grid records, and V2 vector figures.
 
 ## Repository Structure
 
