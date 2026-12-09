@@ -80,7 +80,7 @@ ax2.set_yticks([-2, 0, 2])
 ax2.set_xlabel(r"Physical time $r$")
 ax2.set_ylabel(r"Representative $\widehat{c}(r)$")
 ax2.set_title(r"(b) Analytical Representatives ($h=M=1$)")
-qk.place_panel_top_legend(ax2, ncol=1, fontsize=8.4, title_above=False)
+qk.place_panel_top_legend(ax2, ncol=1, fontsize=8.5, title_above=False)
 
 qk.export_figure(
     fig,

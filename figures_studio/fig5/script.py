@@ -63,7 +63,7 @@ ax2.xaxis.set_minor_formatter(NullFormatter())
 ax2.set_xlabel(r"Joint scale $h = \eta = \varepsilon$")
 ax2.set_ylabel(r"Magnitude")
 ax2.set_title(r"(b) Joint Small-Scale Response")
-qk.place_panel_top_legend(ax2, ncol=2, fontsize=8.4, title_above=False)
+qk.place_panel_top_legend(ax2, ncol=2, fontsize=8.5, title_above=False)
 
 qk.add_clean_lateral_callout(
     ax2,
