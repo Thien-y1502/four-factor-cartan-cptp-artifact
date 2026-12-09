@@ -32,7 +32,7 @@ with csv_path.open("w", newline="", encoding="utf-8") as f:
         w.writerow([f"{rr:.6f}", f"{cs:.8f}", f"{ch:.8f}"])
 
 preset = qk.apply_style("elsevier_cassc", base_font=9.8, title_font=10.2, tick_font=9.2, legend_font=8.8)
-fig, ax = plt.subplots(figsize=(preset["width_1col"] * 1.15, 3.30), constrained_layout=True)
+fig, ax = plt.subplots(figsize=(preset["width_1col"] * 1.15, 3.10), constrained_layout=True)
 
 ax.plot(r_src, c_src, color=qk.OI["blue"], linewidth=2.1, label=r"Analytical source $c(r) = -4r^3 + \frac{11}{2}r^2 - \frac{3}{2}r$")
 ax.plot(r_rep, c_rep, color=qk.OI["orange"], marker="s", linestyle="-", linewidth=1.9, label=r"Two-piece representative $\widehat{c}(r)$")
@@ -40,9 +40,9 @@ ax.plot([0.0, 0.0], [0.0, c0], color=qk.OI["orange"], linestyle=":", linewidth=1
 ax.plot([1.0, 1.0], [cend, 0.0], color=qk.OI["orange"], linestyle=":", linewidth=1.4)
 ax.scatter([0.0, 1.0], [0.0, 0.0], color=qk.OI["black"], s=34, zorder=6)
 
-qk.ortho_callout(ax, r"$c_0 \approx -0.2626$", xy=(0.0, c0), xytext=(0.24, -0.31), color=qk.OI["orange"], mode="hv", fontsize=8.8)
-qk.ortho_callout(ax, r"$c_m \approx +0.2293$", xy=(0.5, cm), xytext=(0.21, 0.25), color=qk.OI["orange"], mode="hv", fontsize=8.8)
-qk.ortho_callout(ax, r"Matched $(h,x,q,M,d)$" + "\n" + r"$(1,0,\frac{1}{12},\frac{23}{840},\frac{1}{30})$", xy=(1.0, cend), xytext=(0.80, -0.27), color=qk.OI["blue"], mode="hv", fontsize=8.6)
+qk.add_clean_lateral_callout(ax, xy=(0.0, c0), xytext=(0.18, -0.29), text=r"$c_0 \approx -0.2626$", color=qk.OI["orange"], side="right", shrinkB=6.0, fontsize=8.6, bold=False)
+qk.add_clean_lateral_callout(ax, xy=(0.5, cm), xytext=(0.28, 0.25), text=r"$c_m \approx +0.2293$", color=qk.OI["orange"], side="left", shrinkB=6.0, fontsize=8.6, bold=False)
+qk.add_clean_lateral_callout(ax, xy=(1.0, cend), xytext=(0.68, -0.22), text=r"Matched $(h,x,q,M,d)$" + "\n" + r"$(1,0,\frac{1}{12},\frac{23}{840},\frac{1}{30})$", color=qk.OI["blue"], side="left", ha="center", shrinkB=6.0, fontsize=8.5, bold=False)
 
 qk.style_axes(ax, grid="major")
 ax.set_xlim(-0.06, 1.06)

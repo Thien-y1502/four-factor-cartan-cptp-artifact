@@ -39,7 +39,7 @@ with csv_path.open("w", newline="", encoding="utf-8") as f:
         w.writerow([f"{rr:.2f}", f"{kb:.8f}", f"{ki:.8f}"])
 
 preset = qk.apply_style("elsevier_cassc", base_font=9.8, title_font=10.2, tick_font=9.2, legend_font=8.8)
-fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(preset["width_2col"], 3.45), constrained_layout=True)
+fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(preset["width_2col"], 3.30), constrained_layout=True)
 
 # Panel (a): Normalized exact image Q^2 + Dn^2 <= 1
 ax1.fill(Q_circ, Dn_circ, color=qk.OI["blue_bg"], alpha=0.9, zorder=1)
@@ -48,15 +48,15 @@ ax1.axhline(0, color="#94A3B8", linestyle=":", linewidth=0.8)
 ax1.axvline(0, color="#94A3B8", linestyle=":", linewidth=0.8)
 ax1.scatter([0.0], [1.0], color=qk.OI["blue"], marker="o", s=54, zorder=5)
 ax1.scatter([0.0], [0.55], color=qk.OI["orange"], marker="s", s=54, zorder=5)
-ax1.text(0.0, -0.44, r"Feasible:" + "\n" + r"$Q^2 + D_{\mathrm{n}}^2 \leq 1$", ha="center", va="center", fontsize=9.4, color=qk.OI["slate"])
+ax1.text(0.0, -0.56, r"Feasible:" + "\n" + r"$Q^2 + D_{\mathrm{n}}^2 \leq 1$", ha="center", va="center", fontsize=9.2, color=qk.OI["slate"])
 
-qk.ortho_callout(ax1, r"Boundary $(0,1)$", xy=(0.0, 1.0), xytext=(0.62, 0.84), color=qk.OI["blue"], mode="hv", fontsize=8.8)
-qk.ortho_callout(ax1, r"Interior $(0,0.55)$", xy=(0.0, 0.55), xytext=(0.62, 0.34), color=qk.OI["orange"], mode="hv", fontsize=8.8)
+qk.add_clean_lateral_callout(ax1, xy=(0.0, 1.0), xytext=(0.75, 1.12), text=r"Boundary $(0,1)$", color=qk.OI["blue"], side="right", shrinkB=6.0, fontsize=8.6, bold=False)
+qk.add_clean_lateral_callout(ax1, xy=(0.0, 0.55), xytext=(0.05, 0.16), text=r"Interior $(0,0.55)$", color=qk.OI["orange"], side="right", ha="center", shrinkB=6.0, fontsize=8.6, bold=False)
 
 qk.style_axes(ax1, grid="")
 ax1.set_aspect("equal", adjustable="box")
-ax1.set_xlim(-1.25, 1.35)
-ax1.set_ylim(-1.22, 1.28)
+ax1.set_xlim(-1.25, 1.75)
+ax1.set_ylim(-1.22, 1.38)
 ax1.set_xticks([-1, 0, 1])
 ax1.set_yticks([-1, 0, 1])
 ax1.set_xlabel(r"Normalized mean $Q$")
@@ -80,7 +80,7 @@ ax2.set_yticks([-2, 0, 2])
 ax2.set_xlabel(r"Physical time $r$")
 ax2.set_ylabel(r"Representative $\widehat{c}(r)$")
 ax2.set_title(r"(b) Analytical Representatives ($h=M=1$)")
-qk.place_top_legend(fig, ncol=2, y=1.01, fontsize=8.8)
+qk.place_panel_top_legend(ax2, ncol=1, fontsize=8.4, title_above=False)
 
 qk.export_figure(
     fig,

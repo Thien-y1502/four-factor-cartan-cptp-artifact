@@ -27,7 +27,7 @@ def load_xyz(name: str):
     )
 
 preset = qk.apply_style("elsevier_cassc", base_font=9.8, title_font=10.2, tick_font=9.0, legend_font=8.8)
-fig = plt.figure(figsize=(preset["width_2col"], 3.50), constrained_layout=True)
+fig = plt.figure(figsize=(preset["width_2col"], 3.30), constrained_layout=True)
 gs = fig.add_gridspec(1, 2, width_ratios=[1.0, 1.15])
 
 # Panel (a): 3D Bloch sphere transformed great circles
@@ -56,6 +56,7 @@ ax1.set_ylabel(r"$r_y$", labelpad=2)
 ax1.zaxis.set_rotate_label(False)
 ax1.set_zlabel(r"$r_z$", rotation=0, labelpad=4)
 ax1.set_title(r"(a) Bloch-Channel Action ($\rho_y$ outputs)")
+qk.place_panel_top_legend(ax1, ncol=2, fontsize=8.6, title_above=False)
 
 # Panel (b): Spin phase-space contrast 4*pi*Delta Q
 ax2 = fig.add_subplot(gs[0, 1])
@@ -65,7 +66,7 @@ th_u = np.sort(np.unique([float(r["theta_over_pi"]) for r in sp_rows]))
 Z = np.array([float(r["four_pi_delta_Q"]) for r in sp_rows]).reshape(len(th_u), len(phi_u))
 
 cmap_oi = LinearSegmentedColormap.from_list("oi_div", [qk.OI["blue"], "#F8FAFC", qk.OI["orange"]])
-pcm = ax2.pcolormesh(phi_u, th_u, Z, cmap=cmap_oi, vmin=-0.1303811366, vmax=0.1303811366, shading="auto")
+pcm = ax2.pcolormesh(phi_u, th_u, Z, cmap=cmap_oi, vmin=-0.1303811366, vmax=0.1303811366, shading="auto", rasterized=True, edgecolor="none", linewidth=0)
 cbar = fig.colorbar(pcm, ax=ax2, fraction=0.048, pad=0.04)
 cbar.set_label(r"$4\pi\,\Delta Q$", fontsize=9.5)
 cbar.ax.tick_params(labelsize=8.8)
@@ -78,7 +79,6 @@ ax2.set_yticks([0.0, 0.5, 1.0])
 ax2.set_xlabel(r"$\varphi / \pi$")
 ax2.set_ylabel(r"$\vartheta / \pi$")
 ax2.set_title(r"(b) Spin Phase-Space Contrast ($49\times 25$)")
-qk.place_top_legend(fig, ncol=2, y=1.01, fontsize=9.0)
 
 qk.export_figure(
     fig,

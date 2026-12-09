@@ -28,7 +28,7 @@ preset = qk.apply_style("elsevier_cassc", base_font=9.8, title_font=10.2, tick_f
 fig, ax = plt.subplots(figsize=(preset["width_1col"] * 1.15, 2.75), constrained_layout=True)
 
 ax.axvline(1.0, color=qk.OI["slate"], linestyle="--", linewidth=1.3, zorder=1)
-ax.text(1.0, 2.52, r"Parity ($G=1$)", ha="center", va="bottom", fontsize=9.0, color=qk.OI["slate"])
+ax.text(1.07, 2.50, r"Parity ($G=1$)", ha="left", va="bottom", fontsize=9.0, color=qk.OI["slate"])
 
 ax.errorbar(
     folds, y_vals, xerr=[minus, plus],
@@ -50,7 +50,7 @@ ax.set_xticks([1, 2, 5, 10, 20])
 ax.set_xticklabels(["1", "2", "5", "10", "20"])
 ax.xaxis.set_minor_formatter(NullFormatter())
 ax.set_yticks([1.0, 2.0])
-ax.set_yticklabels(["Perturbed word\nvs. step3", "PL4 replay\nvs. step3"])
+ax.set_yticklabels(["Perturbed word\nvs. Step-3", "PL4 replay\nvs. Step-3"])
 ax.set_xlabel(r"Aggregate error-reduction factor $G = 10^{-\widehat{\theta}}$ (log scale)")
 ax.set_title(r"Recorded Finite-Grid Contrasts (95% Seed-Clustered CIs)")
 

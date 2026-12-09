@@ -35,7 +35,7 @@
   },
   box/.style={
     draw=#1, fill=#1Bg, line width=1.05pt, rounded corners=3.5pt,
-    inner sep=6.5pt, align=center
+    inner sep=6.5pt, align=center, execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}
   },
   hdr/.style={
     font=\rmfamily\fontsize{10.2}{12}\selectfont\bfseries, anchor=west
@@ -49,27 +49,27 @@
 % =====================================================================
 % LAYER 1 (TOP): CHRONOLOGICAL FOUR-FACTOR SYSTEM PROPAGATION
 % =====================================================================
-\node[box=oiSlate, text width=1.45cm, minimum height=1.68cm] (rho0) at (0, 0) {
+\node[box=oiSlate, text width=1.45cm, minimum height=1.72cm] (rho0) at (0, 0) {
   \btitle{Initial}\\[3pt]
   $\rho^{(0)}$
 };
 
-\node[box=oiOrange, text width=2.75cm, minimum height=1.68cm, right=0.65cm of rho0] (p1) {
+\node[box=oiOrange, text width=2.75cm, minimum height=1.72cm, right=0.80cm of rho0] (p1) {
   \btitle{$\Phi_1 = e^{c_0\mathcal{A}}$}\\[3pt]
   Unitary boundary\\($\Delta t = 0$)
 };
 
-\node[box=oiBlue, text width=3.35cm, minimum height=1.68cm, right=0.65cm of p1] (p2) {
+\node[box=oiBlue, text width=3.35cm, minimum height=1.72cm, right=0.80cm of p1] (p2) {
   \btitle{$\Phi_2 = e^{\frac{h}{2}(\mathcal{L}+u_2\mathcal{A})}$}\\[3pt]
   GKSL drift $+$ drive\\$u_2 = 2(c_m-c_0)/h$
 };
 
-\node[box=oiGreen, text width=3.35cm, minimum height=1.68cm, right=0.65cm of p2] (p3) {
+\node[box=oiGreen, text width=3.35cm, minimum height=1.72cm, right=0.80cm of p2] (p3) {
   \btitle{$\Phi_3 = e^{\frac{h}{2}(\mathcal{L}+u_3\mathcal{A})}$}\\[3pt]
   GKSL drift $+$ drive\\$u_3 = 2(c_1-c_m)/h$
 };
 
-\node[box=oiPurple, text width=2.75cm, minimum height=1.68cm, right=0.65cm of p3] (p4) {
+\node[box=oiPurple, text width=2.75cm, minimum height=1.72cm, right=0.80cm of p3] (p4) {
   \btitle{$\Phi_4 = e^{(x-c_1)\mathcal{A}}$}\\[3pt]
   Unitary boundary\\($\Delta t = 0$)
 };
@@ -79,7 +79,8 @@
 \draw[oarr, oiBlue]   (p2.east) -- node[above=2pt, lblpill, text=oiSlate] {$\rho^{(2)}$} (p3.west);
 \draw[oarr, oiGreen]  (p3.east) -- node[above=2pt, lblpill, text=oiSlate] {$\rho^{(3)}$} (p4.west);
 
-\node[box=oiSlate, text width=16.05cm, minimum height=0.88cm, anchor=north west] (compbar)
+\path let \p1=(rho0.west), \p2=(p4.east), \n1={\x2-\x1-13pt} in
+  node[box=oiSlate, text width=\n1, minimum height=0.88cm, anchor=north west] (compbar)
   at ($(rho0.south west) + (0, -0.45cm)$) {
   Compiled propagator $\widehat{\mathcal{U}}_h = \Phi_4\Phi_3\Phi_2\Phi_1$ acting on $\rho^{(0)} \mapsto \rho^{(4)}$ (exact factorwise CPTP composition)
 };
@@ -95,37 +96,37 @@
 % =====================================================================
 \coordinate (L2topY) at ($(L1box.south) + (0, -0.92cm)$);
 
-\node[box=oiSlate, text width=3.10cm, minimum height=1.05cm, anchor=north west] (sysin)
+\node[box=oiSlate, text width=3.30cm, minimum height=1.28cm, anchor=north west] (sysin)
   at ($(rho0.west |- L2topY) + (0, -0.58cm)$) {
   \btitle{System State}\\[2pt]
   $\rho \in \mathcal{D}(\mathbb{C}^n)$
 };
 
-\node[box=oiGreen, text width=3.10cm, minimum height=1.05cm, below=0.45cm of sysin] (envin) {
+\node[box=oiGreen, text width=3.30cm, minimum height=1.28cm, below=0.45cm of sysin] (envin) {
   \btitle{Fresh Environment $E_j$}\\[2pt]
   $|0\rangle\langle 0|_{E_j}$
 };
 
-\node[box=oiBlue, text width=2.85cm, minimum height=2.55cm, anchor=north west] (dilate)
+\node[box=oiBlue, text width=2.95cm, minimum height=3.01cm, anchor=north west] (dilate)
   at ($(sysin.north east) + (0.95cm, 0)$) {
   \btitle{Stinespring Dilation}\\[4pt]
   Joint unitary\\
   $W_j(\rho\otimes|0\rangle\langle 0|)W_j^\dagger$
 };
 
-\node[box=oiPurple, text width=3.35cm, minimum height=1.05cm, anchor=north west] (sysout)
+\node[box=oiPurple, text width=3.40cm, minimum height=1.28cm, anchor=north west] (sysout)
   at ($(dilate.north east) + (0.95cm, 0)$) {
   \btitle{Channel Output}\\[2pt]
   $\Phi_j(\rho) = \mathrm{Tr}_{E_j}[\,\cdot\,]$
 };
 
-\node[box=oiOrange, text width=3.35cm, minimum height=1.05cm, below=0.45cm of sysout] (discard) {
+\node[box=oiOrange, text width=3.40cm, minimum height=1.28cm, below=0.45cm of sysout] (discard) {
   \btitle{Environment Discard}\\[2pt]
   $\mathrm{Tr}_{E_j}$ (no postselection)
 };
 
 \path let \p1=(sysout.east), \p2=(p4.east), \n1={\x2-\x1-0.85cm-13pt} in
-  node[box=oiSlate, text width=\n1, minimum height=2.55cm, anchor=north west] (kraus)
+  node[box=oiSlate, text width=\n1, minimum height=3.01cm, anchor=north west] (kraus)
   at ($(sysout.north east) + (0.85cm, 0)$) {
   \btitle{Equivalent Kraus Form}\\[4pt]
   $\Phi_j(\rho) = \sum_\nu K_{j\nu}\rho K_{j\nu}^\dagger$\\[3pt]
@@ -151,10 +152,10 @@
   \node[layerframe=oiGreen, fit=(L2title)(sysin)(envin)(dilate)(sysout)(discard)(kraus)] (L2box) {};
 \end{scope}
 
-% Orthogonal connector from Layer 1 (p2/p3 via compbar) -> Layer 2 dilate (clear of L2title!)
-\coordinate (midGap) at ($(L1box.south)!0.50!(L2box.north)$);
-\coordinate (dropDil) at ($(dilate.north) + (1.00cm, 0)$);
-\draw[oarr, oiBlue, line width=1.25pt] (p2.south |- compbar.south) |- (midGap) -| (dropDil);
+% Orthogonal connector from Layer 1 (p2 via compbar) -> Layer 2 dilate (zero dangling stub!)
+\coordinate (dropDil) at ($(dilate.north) + (0.80cm, 0)$);
+\coordinate (p2comp) at ($(p2.south |- compbar.south)$);
+\draw[oarr, oiBlue, line width=1.25pt] (p2comp) -- ($(p2comp) + (0, -0.45cm)$) -| (dropDil);
 
 \end{tikzpicture}
 \end{document}
